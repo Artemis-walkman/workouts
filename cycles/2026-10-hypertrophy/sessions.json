@@ -1,0 +1,3931 @@
+{
+  "schema_version": "1.0",
+  "athlete_id": "artem",
+  "cycle_id": "2026-10-hypertrophy",
+  "cycle_start": "2026-10-12",
+  "cycle_end": "2026-11-27",
+  "source_plan_url": "https://docs.google.com/document/d/1s2yVb6cTq9O-rrLOdoOA-Ykya8eDmWQOs1AKaJDJWc0/edit",
+  "conventions": {
+    "weight_kg": "Recorded machine stack/display or added load; for dumbbells per-hand values, see weight_basis.",
+    "weight_basis": {
+      "per_hand": "One dumbbell's weight in kg, not pair sum.",
+      "added": "Additional weight for pull-ups in kg, bodyweight excluded.",
+      "machine_display": "Number on machine display/stack; machine dependent.",
+      "machine_display_total": "One-arm supported row machine reading, NOT per-arm weight.",
+      "per_side_stack": "Cable stack per side / arm; not total across two cables.",
+      "bar_or_machine_display": "Reported load, setup not verified.",
+      "bodyweight": "No external load; weight_kg is null."
+    },
+    "reps_unit": {
+      "reps": "Repetitions per set",
+      "per_arm": "Each arm",
+      "per_leg": "Each leg",
+      "per_side": "Each side"
+    },
+    "rir_min_max": "Inclusive interval estimated by athlete; max=null for e.g. RIR 5+; null=null when unknown.",
+    "control_score": "Self-reported technique/control rating out of 10; null when not reported.",
+    "unknown": "Unknown values remain null; never infer missing weight or RIR.",
+    "source_quality": "Sessions 1-6 reconstructed from an earlier conversation summary, sessions 7-18 transcribed from user-posted logs and follow-up corrections.",
+    "privacy": "Source contains wellness self-reports; repository is public."
+  },
+  "sessions": [
+    {
+      "id": "s01",
+      "sequence": 1,
+      "date": "2026-10-12",
+      "workout": "A",
+      "stage": 1,
+      "source_quality": "reconstructed_from_conversation_summary",
+      "bodyweight_kg": null,
+      "sleep_hours": null,
+      "wellbeing": null,
+      "energy": null,
+      "stress": null,
+      "duration_min": 75,
+      "fatigue": null,
+      "pain": "Кратковременный дискомфорт поясницы после подъёмов ног в висе, позднее прошёл; плечи без боли.",
+      "notes": "Адаптация; 18 основных подходов и два внеплановых подъёма ног. Dead bug в варианте только ногами.",
+      "fatigue_range": [
+        6,
+        7
+      ],
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 13,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 13,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 13,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 120,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 120,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ],
+          "notes": "Подъёмы сидя стали постоянным вариантом позднее в цикле; исходная позиция не уточнена."
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 20,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 45,
+              "reps": 20,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            }
+          ],
+          "notes": "Первый подход лёгкий, без точного RIR."
+        },
+        {
+          "exercise_id": "dead_bug",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": null,
+              "reps": 15,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            }
+          ],
+          "notes": "Выполнялись только движения ног."
+        },
+        {
+          "exercise_id": "hanging_leg_raise_extra",
+          "weight_basis": "bodyweight",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 5,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": null,
+              "reps": 5,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            }
+          ],
+          "notes": "Вне плана, связаны с кратковременным дискомфортом поясницы."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "sequence": 2,
+      "date": "2026-10-14",
+      "workout": "B",
+      "stage": 1,
+      "source_quality": "reconstructed_from_conversation_summary",
+      "bodyweight_kg": null,
+      "sleep_hours": null,
+      "wellbeing": null,
+      "energy": null,
+      "stress": null,
+      "duration_min": 75,
+      "fatigue": 7,
+      "pain": "Во время сведений рук небольшое ощущение в плече, прошло после коррекции; поясница без боли.",
+      "notes": "Болгарские: баланс ограничивал выполнение; правая ягодица ощущалась сильнее, левая передняя поверхность бедра. В face pull корпус отклонялся назад.",
+      "exercises": [
+        {
+          "exercise_id": "preacher_curl",
+          "weight_basis": "bar_or_machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_french_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "weighted_pullup",
+          "weight_basis": "added",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 7,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "pallof_press",
+          "weight_basis": "machine_stack",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "bulgarian_split_squat",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 8,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 8,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_shoulder_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 17.5,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_fly",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            }
+          ],
+          "notes": "На первом сеансе корректировали чрезмерный наклон и растяжение плеч."
+        },
+        {
+          "exercise_id": "cable_lateral_raise",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "face_pull",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 20,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ],
+          "notes": "Ранее отклонялся назад."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "sequence": 3,
+      "date": "2026-10-16",
+      "workout": "C",
+      "stage": 1,
+      "source_quality": "reconstructed_from_conversation_summary",
+      "bodyweight_kg": null,
+      "sleep_hours": null,
+      "wellbeing": null,
+      "energy": null,
+      "stress": null,
+      "duration_min": 67,
+      "fatigue": 3,
+      "pain": "Нет боли в пояснице и плечах.",
+      "notes": "Горизонтальный жим с ногами на скамье; гакк-приседания на незнакомом тренажёре.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 13,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 13,
+              "rir_min": 5,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 13,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_db_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Первое знакомство с машиной."
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            }
+          ],
+          "notes": "Позиция не уточнена."
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "sequence": 4,
+      "date": "2026-10-19",
+      "workout": "A",
+      "stage": 2,
+      "source_quality": "reconstructed_from_conversation_summary",
+      "bodyweight_kg": null,
+      "sleep_hours": null,
+      "wellbeing": null,
+      "energy": null,
+      "stress": null,
+      "duration_min": 85,
+      "fatigue": null,
+      "pain": null,
+      "notes": "Dead bug пропущен. Приём пищи слишком близко к тренировке вызвал тяжесть в желудке.",
+      "fatigue_range": [
+        7,
+        8
+      ],
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12.5,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 0,
+              "rir_max": 1,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 120,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 130,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 130,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            }
+          ],
+          "notes": "Одинаковость глубины не подтверждена."
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Последующее предпочтение — сидя; позиция этого занятия не уточнена."
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "sequence": 5,
+      "date": "2026-10-24",
+      "workout": "B",
+      "stage": 2,
+      "source_quality": "reconstructed_from_conversation_summary",
+      "bodyweight_kg": 85.7,
+      "sleep_hours": 5.5,
+      "wellbeing": null,
+      "energy": 7,
+      "stress": 8,
+      "duration_min": 100,
+      "fatigue": 7,
+      "pain": "Нет боли после тренировки.",
+      "notes": "Фактически 23 подхода: лишний третий подход жима гантелей сидя. Улучшили технику сведений и face pull; болгарские приседания всё ещё ограничивались балансом.",
+      "exercises": [
+        {
+          "exercise_id": "preacher_curl",
+          "weight_basis": "bar_or_machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_french_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12.5,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 15,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "weighted_pullup",
+          "weight_basis": "added",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 8,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "pallof_press",
+          "weight_basis": "machine_stack",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "bulgarian_split_squat",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_shoulder_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 8,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ],
+          "notes": "Третий подход был дополнительным, не предусмотрен планом."
+        },
+        {
+          "exercise_id": "cable_fly",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 16,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_lateral_raise",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 16,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 19,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "face_pull",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 16,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 17,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "sequence": 6,
+      "date": "2026-10-26",
+      "workout": "C",
+      "stage": 2,
+      "source_quality": "reconstructed_from_conversation_summary",
+      "bodyweight_kg": null,
+      "sleep_hours": 9,
+      "wellbeing": null,
+      "energy": null,
+      "stress": 8,
+      "duration_min": 100,
+      "fatigue": 7,
+      "pain": "Нет боли.",
+      "notes": "На тяге одной рукой 80 кг — показание тренажёра, не вес на каждую руку. Освоены подъёмы в стороны сидя. Третий подход сгибаний ног подтверждён как 55 кг × 10.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_db_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 80,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 80,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 80,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Уточнённая посадка на опоре; 80 кг — общая шкала машины."
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Другая машина, чем на C #3."
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 22.5,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 14,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "sequence": 7,
+      "date": "2026-10-29",
+      "workout": "A",
+      "stage": 3,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 8,
+      "wellbeing": 6,
+      "energy": 6,
+      "stress": 8,
+      "duration_min": 100,
+      "fatigue": 7,
+      "pain": "Плечо 1/10; поясница 0/10. Дискомфорт плеча связан с позой сна.",
+      "notes": "Контроль рёбер и таза 9/10.",
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 11,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 13,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 140,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 140,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 140,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "dead_bug",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 9
+            },
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "sequence": 8,
+      "date": "2026-10-31",
+      "workout": "B",
+      "stage": 3,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 8,
+      "wellbeing": 8,
+      "energy": 8,
+      "stress": 7,
+      "duration_min": 90,
+      "fatigue": 7,
+      "pain": "Нет болей; отмечено чувство напряжения в правой верхней трапеции.",
+      "notes": "Контроль рёбер и таза 9/10. Нет штанги 27,5 кг на скамье Скотта.",
+      "exercises": [
+        {
+          "exercise_id": "preacher_curl",
+          "weight_basis": "bar_or_machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_french_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "weighted_pullup",
+          "weight_basis": "added",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 9,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12,
+              "reps": 9,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "pallof_press",
+          "weight_basis": "machine_stack",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15,
+              "rir_min": 5,
+              "rir_max": null,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "bulgarian_split_squat",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_shoulder_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_fly",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_lateral_raise",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "face_pull",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "sequence": 9,
+      "date": "2026-11-02",
+      "workout": "C",
+      "stage": 3,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 7,
+      "wellbeing": 9,
+      "energy": 8,
+      "stress": 7,
+      "duration_min": 90,
+      "fatigue": 8,
+      "pain": "Нет боли; напряжение правой трапеции 1/10 до занятия, 0/10 после.",
+      "notes": "Третий подход гакк-приседаний 20×12 RIR 2–3 добавлен пользователем позднее. Контроль корпуса 9/10.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 14,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 14,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_db_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 80,
+              "reps": 13,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 80,
+              "reps": 14,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 80,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Техника освоена, ровная."
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "sequence": 10,
+      "date": "2026-11-04",
+      "workout": "A",
+      "stage": 4,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 9,
+      "wellbeing": 7,
+      "energy": 7,
+      "stress": 8,
+      "duration_min": 82,
+      "fatigue": 8,
+      "pain": "Нет боли; поясница, плечи, трапеция 0/10.",
+      "notes": "Жим ногами на альтернативной машине с меньшей амплитудой — не сопоставлять вес с основной. Контроль корпуса 9/10. В зале нет гантелей 37,5 кг.",
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 8,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 9,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 8,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 11,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 150,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 150,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 150,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ],
+          "notes": "Альтернативный тренажёр; амплитуда меньше."
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 13,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "dead_bug",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            },
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "sequence": 11,
+      "date": "2026-11-06",
+      "workout": "B",
+      "stage": 4,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 9,
+      "wellbeing": 8,
+      "energy": 8,
+      "stress": 6,
+      "duration_min": 75,
+      "fatigue": 7,
+      "pain": "Нет боли.",
+      "notes": "Жим сидя ухудшал технику при новой нагрузке. Контроль рёбер и таза 9/10. Пользователь указал 22,6 кг на гантель; значение сохранено как записано.",
+      "exercises": [
+        {
+          "exercise_id": "preacher_curl",
+          "weight_basis": "bar_or_machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 8,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_french_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "weighted_pullup",
+          "weight_basis": "added",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 8,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "pallof_press",
+          "weight_basis": "machine_stack",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "bulgarian_split_squat",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": 17.5,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_shoulder_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 22.6,
+              "reps": 13,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 22.6,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ],
+          "notes": "Техника ухудшается при большем весе."
+        },
+        {
+          "exercise_id": "cable_fly",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_lateral_raise",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 19,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "face_pull",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "sequence": 12,
+      "date": "2026-11-09",
+      "workout": "C",
+      "stage": 4,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": 87,
+      "sleep_hours": 8,
+      "wellbeing": 8,
+      "energy": 7,
+      "stress": 9,
+      "duration_min": 70,
+      "fatigue": 7,
+      "pain": "Нет боли.",
+      "notes": "Последний подход горизонтального жима до отказа RIR 0.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_db_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 9,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 0,
+              "rir_max": 0,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "sequence": 13,
+      "date": "2026-11-11",
+      "workout": "A",
+      "stage": 5,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 9.5,
+      "wellbeing": 8,
+      "energy": 9,
+      "stress": 7,
+      "duration_min": 75,
+      "fatigue": 9,
+      "pain": null,
+      "notes": "24 рабочих подхода, в том числе два опциональных; дополнительный подход подъёмов сидя доведён до RIR 0. Dead bug контроль 8/10.",
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 8,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ],
+          "notes": "Последний подход опциональный; пользователь написал вес 40 кг, контекст — гантель в каждой руке."
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 140,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 140,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 140,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ],
+          "notes": "Привычный тренажёр."
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 1,
+              "rir_max": 1,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 0,
+              "rir_max": 0,
+              "control_score": null
+            }
+          ],
+          "notes": "Четвёртый подход опциональный, до отказа."
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 16,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "dead_bug",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 8
+            },
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "sequence": 14,
+      "date": "2026-11-13",
+      "workout": "B",
+      "stage": 5,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 8,
+      "wellbeing": 7,
+      "energy": 7,
+      "stress": 7,
+      "duration_min": 100,
+      "fatigue": 8,
+      "pain": "Нет боли.",
+      "notes": "Третий подход подтягиваний +12 кг ×10 RIR1–2 подтверждён поздним сообщением пользователя.",
+      "exercises": [
+        {
+          "exercise_id": "preacher_curl",
+          "weight_basis": "bar_or_machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_french_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "weighted_pullup",
+          "weight_basis": "added",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "pallof_press",
+          "weight_basis": "machine_stack",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 9
+            },
+            {
+              "weight_kg": 25,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "bulgarian_split_squat",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 7,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_shoulder_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 22.6,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 22.6,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ],
+          "notes": "Вес 22,6 указан пользователем."
+        },
+        {
+          "exercise_id": "cable_fly",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 13,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_lateral_raise",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "face_pull",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 16,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 18,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "sequence": 15,
+      "date": "2026-11-20",
+      "workout": "C",
+      "stage": 5,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 7,
+      "wellbeing": 8,
+      "energy": 7,
+      "stress": 6,
+      "duration_min": 70,
+      "fatigue": 8,
+      "pain": "Нет боли.",
+      "notes": "Была неделя пропуска из-за простуды, затем возвращение к тренировкам.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 17.5,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_db_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 8,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 90,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 60,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 60,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 60,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "sequence": 16,
+      "date": "2026-11-23",
+      "workout": "A",
+      "stage": 6,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 7.5,
+      "wellbeing": 8,
+      "energy": 9,
+      "stress": 6,
+      "duration_min": 40,
+      "fatigue": 5,
+      "pain": null,
+      "notes": "Разгрузка: RIR почти везде 2–3 вместо цели 3–4. Dead bug контроль 10/10.",
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 9,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 130,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "dead_bug",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "sequence": 17,
+      "date": "2026-11-25",
+      "workout": "B",
+      "stage": 6,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 6,
+      "wellbeing": 7,
+      "energy": 7,
+      "stress": 8,
+      "duration_min": 55,
+      "fatigue": 6,
+      "pain": "Нет боли.",
+      "notes": "К концу тренировки резко стало субъективно тяжело; пользователь связывает с недосыпом.",
+      "exercises": [
+        {
+          "exercise_id": "preacher_curl",
+          "weight_basis": "bar_or_machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 11,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_french_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12.5,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "weighted_pullup",
+          "weight_basis": "added",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 8,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 8,
+              "reps": 9,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "pallof_press",
+          "weight_basis": "machine_stack",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "bulgarian_split_squat",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": 17.5,
+              "reps": 8,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": 8,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_shoulder_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_fly",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_lateral_raise",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "face_pull",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 20,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "sequence": 18,
+      "date": "2026-11-27",
+      "workout": "C",
+      "stage": 6,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 8,
+      "wellbeing": 8,
+      "energy": 8,
+      "stress": 6,
+      "duration_min": 45,
+      "fatigue": 4,
+      "pain": null,
+      "notes": "Финальная разгрузочная сессия; поле боли не заполнено, отсутствие боли не подтверждено.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_db_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 11,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
