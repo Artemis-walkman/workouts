@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "athlete_id": "artem",
+  "cycle_id": "2026-12-hypertrophy",
+  "cycle_start": null,
+  "cycle_end": null,
+  "source_plan_url": "https://github.com/Artemis-walkman/workouts/blob/main/cycles/2026-12-hypertrophy/plan.md",
+  "conventions": {
+    "weight_kg": "Recorded machine stack/display or added load; for dumbbells per-hand values, see weight_basis.",
+    "weight_basis": {
+      "per_hand": "One dumbbell's weight in kg, not pair sum.",
+      "added": "Additional weight for pull-ups in kg, bodyweight excluded.",
+      "machine_display": "Number on machine display/stack; machine dependent.",
+      "machine_display_total": "One-arm supported row machine reading, NOT per-arm weight.",
+      "per_side_stack": "Cable stack per side / arm; not total across two cables.",
+      "bar_or_machine_display": "Reported load, setup not verified.",
+      "bodyweight": "No external load; weight_kg is null.",
+      "barbell_total": "Total external barbell load including bar, kg."
+    },
+    "reps_unit": {
+      "reps": "Repetitions per set",
+      "per_arm": "Each arm",
+      "per_leg": "Each leg",
+      "per_side": "Each side"
+    },
+    "rir_min_max": "Inclusive interval estimated by athlete; max=null for e.g. RIR 5+; null=null when unknown.",
+    "control_score": "Self-reported technique/control rating out of 10; null when not reported.",
+    "unknown": "Unknown values remain null; never infer missing weight or RIR.",
+    "source_quality": "User-posted logs and subsequent explicit corrections; missing data are null.",
+    "privacy": "Source contains wellness self-reports; repository is public."
+  },
+  "sessions": []
+}
