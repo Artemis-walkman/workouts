@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "athlete_id": "artem",
   "cycle_id": "2026-12-hypertrophy",
-  "cycle_start": null,
+  "cycle_start": "2026-11-30",
   "cycle_end": null,
   "source_plan_url": "https://github.com/Artemis-walkman/workouts/blob/main/cycles/2026-12-hypertrophy/plan.md",
   "conventions": {
@@ -29,5 +29,215 @@
     "source_quality": "User-posted logs and subsequent explicit corrections; missing data are null.",
     "privacy": "Source contains wellness self-reports; repository is public."
   },
-  "sessions": []
+  "sessions": [
+    {
+      "id": "s01",
+      "sequence": 1,
+      "date": "2026-11-30",
+      "workout": "A",
+      "stage": 1,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 6,
+      "wellbeing": 9,
+      "energy": 9,
+      "stress": 5,
+      "duration_min": 60,
+      "fatigue": 7,
+      "pain": null,
+      "notes": "18 рабочих подходов. Целевой RIR 3–4; фактически 10 подходов с RIR 2–3, 6 с RIR 3–5, два Dead bug с оценкой контроля 10/10. Поля массы тела, боли и остальных комментариев не заполнены.",
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12.5,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 130,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 130,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 15,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 16,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 50,
+              "reps": 18,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ],
+          "notes": "Первый подход 55 кг вместо рекомендованных 50 кг: пользователь перепутал вес."
+        },
+        {
+          "exercise_id": "dead_bug",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            },
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
