@@ -463,6 +463,209 @@
           "notes": "Сидя с весом на коленях. Указано 10 кг; не уточнено, общий вес или на каждое колено. RIR 5+."
         }
       ]
+    },
+    {
+      "id": "s03",
+      "sequence": 3,
+      "date": "2026-12-04",
+      "workout": "C",
+      "stage": 1,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 9.5,
+      "wellbeing": 8,
+      "energy": 7,
+      "stress": 7,
+      "duration_min": 65,
+      "fatigue": 6,
+      "pain": null,
+      "notes": "17 рабочих подходов. Целевой RIR 3–4; фактически 16 подходов RIR 3–5, 1 подход RIR 2–3. Калибровка жима штанги и подъёмов на носки стоя. Масса тела, боль/дискомфорт и остальные итоговые поля не заполнены.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_barbell_press",
+          "weight_basis": "barbell_total",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 70,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 70,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ],
+          "notes": "Первое занятие с жимом штанги в этом цикле, калибровка. Разминочные подходы приведены в дневнике как план, не включены в рабочий объём."
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 18,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 13,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "standing_calf_raise",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ],
+          "notes": "Стоя на возвышенности на одной ноге; пользователь указал +0 кг внешнего отягощения. Один зарегистрированный односторонний подход; повторы по ногам отдельно не указаны."
+        }
+      ]
     }
   ]
 }
