@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mobility &amp; Recovery — Рустам</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+h1 { font-size: 26px; margin: 12px 0 6px; letter-spacing: -.025em; }
+.mob-lead { margin: 0 0 12px; color: var(--text-muted); line-height: 1.5; }
+.mob-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.mob-number { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 11px; background: var(--surface-2); color: var(--accent-2); font-weight: 700; }
+.mob-head { display: flex; align-items: center; gap: 10px; }
+.mob-head h2 { font-size: 16px; margin: 0; }
+.mob-exercise details { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+.mob-exercise summary { font-weight: 600; font-size: 14px; cursor: pointer; }
+.mob-detail { line-height: 1.55; font-size: 14px; }
+.mob-detail h3 { font-size: 14px; margin: 14px 0 4px; }
+.mob-detail p { margin: 0 0 8px; }
+.mob-detail ol { padding-left: 22px; margin: 4px 0 12px; }
+.mob-detail li + li { margin-top: 5px; }
+.mob-check { display: flex; align-items: center; gap: 10px; font-weight: 600; padding: 10px 0 0; cursor: pointer; }
+.mob-check input { width: 21px; height: 21px; accent-color: var(--accent-2); margin: 0; }
+.mob-exercise.is-done .mob-number { background: var(--accent-2); color: var(--surface); }
+.mob-duration { flex: none; color: var(--text-muted); font-size: 13px; }
+.mob-top { margin: 16px 0 20px; }
+.mob-top .progress-fill { background: var(--accent-2); }
+button:focus-visible, summary:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+<a href="Rustam-K.html" class="back-link">← Основная программа A/B</a>
+<header>
+<h1>Mobility &amp; Recovery</h1>
+<p class="mob-lead">Рустам · спокойная домашняя подвижность в дни отдыха. Акцент на тазобедренные суставы, ягодицы, бёдра и поясницу.</p>
+<div class="mob-tags"><span class="tag">18 минут</span><span class="tag">7 упражнений</span><span class="tag">2–3 раза в неделю</span><span class="tag">Стул и стена</span></div>
+</header>
+<div class="callout callout-notice">
+<div class="callout-title">Как выполнять</div>
+<div class="callout-body">В первую неделю — два занятия; далее до трёх при хорошем самочувствии. Интенсивность растяжения лёгкая или умеренная (3–4 из 10), без боли. Используй устойчивый стул без колёс и надёжную опору. Выполняй после выздоровления и медицинского допуска, соблюдая ограничения врача. Дыши свободно, без натуживания, глубоких наклонов головой вниз и резких смен положения. При головокружении или необычной слабости прекрати занятие. Внезапная односторонняя слабость, нарушение речи или зрения требуют экстренной помощи.</div>
+</div>
+<div class="mob-top">
+<div class="progress-bar" role="progressbar" aria-label="Выполнено упражнений" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" id="progress"><div class="progress-fill" id="fill"></div></div>
+<div class="progress-label" aria-live="polite"><span id="count">0 из 7 упражнений</span><span id="percent">0%</span></div>
+</div>
+<section aria-label="Упражнения">
+<article class="exercise mob-exercise">
+<div class="mob-head">
+<span class="mob-number">1</span>
+<div class="exercise-main"><h2>Ходьба на месте</h2><div class="exercise-spec">Marching · 2 мин</div></div>
+<span class="mob-duration">2 мин</span>
+</div>
+<details open>
+<summary>Техника выполнения</summary>
+<div class="mob-detail">
+<h3>Исходное положение</h3><p>Ноги на ширине таза, колени расслаблены, плечи опущены, взгляд вперёд. При необходимости держись за устойчивую опору.</p>
+<h3>Движение</h3><ol><li>Перенеси вес на правую ногу и мягко подними левое колено.</li><li>Опусти стопу с контролем и повтори на другую сторону.</li><li>Руки двигаются естественно; постепенно увеличивай комфортную амплитуду без ускорения.</li></ol>
+<h3>Что чувствовать</h3><p>Лёгкий разогрев без одышки.</p>
+<h3>Типичные ошибки</h3><p>Раскачивание корпуса, резкие шаги, чрезмерный прогиб поясницы.</p>
+</div>
+</details>
+<label class="mob-check"><input type="checkbox" name="completed" aria-label="Ходьба на месте — выполнено"> Выполнено</label>
+</article>
+<article class="exercise mob-exercise">
+<div class="mob-head">
+<span class="mob-number">2</span>
+<div class="exercise-main"><h2>Наклоны таза сидя</h2><div class="exercise-spec">Seated Pelvic Tilt · 2 × 10–12 повторений</div></div>
+<span class="mob-duration">2 мин</span>
+</div>
+<details>
+<summary>Техника выполнения</summary>
+<div class="mob-detail">
+<h3>Исходное положение</h3><p>Сядь на край устойчивого стула без колёс. Стопы на полу, колени примерно под 90°, руки на бёдрах или тазу.</p>
+<h3>Движение</h3><ol><li>На выдохе мягко подкрути таз назад, позволяя пояснице немного округлиться.</li><li>На вдохе наклони таз вперёд до естественного изгиба поясницы.</li><li>Плавно чередуй положения; примерно 2 секунды в каждом направлении.</li></ol>
+<h3>Что чувствовать</h3><p>Мягкое движение таза и поясницы, без сильного напряжения.</p>
+<h3>Типичные ошибки</h3><p>Раскачивать весь корпус, сильно прогибать поясницу или форсировать амплитуду.</p>
+</div>
+</details>
+<label class="mob-check"><input type="checkbox" name="completed" aria-label="Наклоны таза сидя — выполнено"> Выполнено</label>
+</article>
+<article class="exercise mob-exercise">
+<div class="mob-head">
+<span class="mob-number">3</span>
+<div class="exercise-main"><h2>Вращения тазобедренного сустава</h2><div class="exercise-spec">Hip CARs · 2 × 5 кругов на каждую ногу</div></div>
+<span class="mob-duration">3 мин</span>
+</div>
+<details>
+<summary>Техника выполнения</summary>
+<div class="mob-detail">
+<h3>Исходное положение</h3><p>Встань рядом со стеной или устойчивым стулом, держись за опору. Корпус вертикальный, таз направлен вперёд.</p>
+<h3>Движение</h3><ol><li>Перенеси вес на опорную ногу, подними согнутое колено вперёд.</li><li>Медленно отведи колено в сторону и продолжи по небольшой дуге назад.</li><li>Верни стопу на пол. В первом подходе круги в одном направлении, во втором — в обратном.</li><li>Один круг занимает 4–6 секунд. Движение небольшое и комфортное.</li></ol>
+<h3>Что чувствовать</h3><p>Движение в тазобедренном суставе, таз относительно неподвижен.</p>
+<h3>Типичные ошибки</h3><p>Разворот таза, наклон корпуса и прогиб поясницы; не поднимай колено через боль.</p>
+</div>
+</details>
+<label class="mob-check"><input type="checkbox" name="completed" aria-label="Вращения тазобедренного сустава — выполнено"> Выполнено</label>
+</article>
+<article class="exercise mob-exercise">
+<div class="mob-head">
+<span class="mob-number">4</span>
+<div class="exercise-main"><h2>Растяжка сгибателей бедра стоя</h2><div class="exercise-spec">Standing Hip Flexor Stretch · 2 × 30–40 сек на сторону</div></div>
+<span class="mob-duration">3 мин</span>
+</div>
+<details>
+<summary>Техника выполнения</summary>
+<div class="mob-detail">
+<h3>Исходное положение</h3><p>Одна нога впереди, вторая сзади, переднее колено слегка согнуто. Задняя пятка может подниматься. Держись за опору.</p>
+<h3>Движение</h3><ol><li>Слегка подкрути таз назад и мягко напряги ягодицу задней ноги.</li><li>Немного смести таз вперёд, не наклоняя корпус и не прогибая поясницу.</li><li>Остановись при лёгком растяжении передней поверхности заднего бедра.</li><li>Спокойно дыши, затем поменяй ноги.</li></ol>
+<h3>Что чувствовать</h3><p>Лёгкое растяжение спереди бедра задней ноги.</p>
+<h3>Типичные ошибки</h3><p>Чрезмерный шаг, сильный прогиб поясницы, глубокий выпад.</p>
+</div>
+</details>
+<label class="mob-check"><input type="checkbox" name="completed" aria-label="Растяжка сгибателей бедра стоя — выполнено"> Выполнено</label>
+</article>
+<article class="exercise mob-exercise">
+<div class="mob-head">
+<span class="mob-number">5</span>
+<div class="exercise-main"><h2>Динамическая растяжка приводящих</h2><div class="exercise-spec">Lateral Weight Shift · 2 × 8–10 на сторону</div></div>
+<span class="mob-duration">3 мин</span>
+</div>
+<details>
+<summary>Техника выполнения</summary>
+<div class="mob-detail">
+<h3>Исходное положение</h3><p>Стопы шире плеч, носки вперёд или немного наружу. Руками держись за устойчивую опору.</p>
+<h3>Движение</h3><ol><li>Перенеси вес вправо, немного согни правое колено и отведи таз назад.</li><li>Левая нога остаётся почти прямой; почувствуй мягкое растяжение внутренней стороны бедра.</li><li>Вернись в центр и повтори слева.</li><li>Двигайся плавно и непрерывно, без задержки в крайнем положении.</li></ol>
+<h3>Что чувствовать</h3><p>Лёгкое растяжение внутренней поверхности более прямой ноги.</p>
+<h3>Типичные ошибки</h3><p>Глубокий боковой выпад, завал колена внутрь, отрыв стопы, сильный наклон корпуса.</p>
+</div>
+</details>
+<label class="mob-check"><input type="checkbox" name="completed" aria-label="Динамическая растяжка приводящих — выполнено"> Выполнено</label>
+</article>
+<article class="exercise mob-exercise">
+<div class="mob-head">
+<span class="mob-number">6</span>
+<div class="exercise-main"><h2>Растяжка ягодичных сидя</h2><div class="exercise-spec">Seated Figure 4 · 2 × 30–40 сек на сторону</div></div>
+<span class="mob-duration">3 мин</span>
+</div>
+<details>
+<summary>Техника выполнения</summary>
+<div class="mob-detail">
+<h3>Исходное положение</h3><p>Сядь на устойчивый стул, стопы на полу, корпус вертикальный.</p>
+<h3>Движение</h3><ol><li>Положи правую лодыжку на левое бедро чуть выше колена.</li><li>Позволь правому колену свободно опуститься в сторону, не дави на него.</li><li>Если нужно, слегка наклони корпус от тазобедренных суставов, сохраняя голову выше сердца.</li><li>Дыши спокойно. Поменяй сторону.</li></ol>
+<h3>Что чувствовать</h3><p>Мягкое растяжение ягодицы и наружной части бедра поднятой ноги.</p>
+<h3>Типичные ошибки</h3><p>Давление на колено, округление поясницы, перекос таза. При суставной боли пропусти упражнение.</p>
+</div>
+</details>
+<label class="mob-check"><input type="checkbox" name="completed" aria-label="Растяжка ягодичных сидя — выполнено"> Выполнено</label>
+</article>
+<article class="exercise mob-exercise">
+<div class="mob-head">
+<span class="mob-number">7</span>
+<div class="exercise-main"><h2>Растяжка задней поверхности бедра</h2><div class="exercise-spec">Standing Hamstring Stretch · 2 × 20–25 сек на сторону</div></div>
+<span class="mob-duration">2 мин</span>
+</div>
+<details>
+<summary>Техника выполнения</summary>
+<div class="mob-detail">
+<h3>Исходное положение</h3><p>Поставь пятку на невысокую устойчивую опору, колено слегка согнуто. Таз вперёд; держись за опору.</p>
+<h3>Движение</h3><ol><li>Выпрями корпус, затем немного отведи таз назад.</li><li>Сделай небольшой наклон от тазобедренных суставов, сохраняя голову выше сердца.</li><li>Остановись при мягком растяжении задней поверхности бедра. Дыши свободно.</li><li>Плавно вернись и поменяй ногу.</li></ol>
+<h3>Что чувствовать</h3><p>Лёгкое растяжение задней поверхности бедра.</p>
+<h3>Типичные ошибки</h3><p>Тянуться к носку, округлять поясницу, пружинить. При простреле, онемении или покалывании прекрати упражнение.</p>
+</div>
+</details>
+<label class="mob-check"><input type="checkbox" name="completed" aria-label="Растяжка задней поверхности бедра — выполнено"> Выполнено</label>
+</article>
+</section>
+<div class="callout callout-info"><div class="callout-title">Цель занятия</div><div class="callout-body">Закончить с ощущением большей подвижности и меньшей скованности, а не усталости. Не форсируй амплитуду. Для нового занятия нажми «Начать заново».</div></div>
+<div class="controls"><button class="btn" type="button" id="reset">Начать заново</button><button class="btn" type="button" id="expand">Раскрыть всю технику</button></div>
+<p class="footer-note">Чек-лист сохраняется только в этом браузере и не отправляется в тренировочный дневник. Дозировки ориентировочные: при дискомфорте сократи время или пропусти упражнение.</p>
+</main>
+<script>
+(() => {
+  const key = "rustam-mobility-checklist-v1";
+  const checks = Array.from(document.querySelectorAll('input[name="completed"]'));
+  const allDetails = Array.from(document.querySelectorAll(".mob-exercise details"));
+  const progress = document.getElementById("progress");
+  const fill = document.getElementById("fill");
+  const count = document.getElementById("count");
+  const percent = document.getElementById("percent");
+  const expand = document.getElementById("expand");
+  try {
+    const saved = JSON.parse(localStorage.getItem(key) || "[]");
+    if (Array.isArray(saved)) checks.forEach((c, i) => { c.checked = saved[i] === true; });
+  } catch (_) {}
+  function update() {
+    const completed = checks.filter(c => c.checked).length;
+    const pct = Math.round(100 * completed / checks.length);
+    checks.forEach(c => c.closest("article").classList.toggle("is-done", c.checked));
+    progress.setAttribute("aria-valuenow", String(completed));
+    fill.style.width = pct + "%";
+    count.textContent = completed === checks.length ? "Комплекс выполнен!" : completed + " из " + checks.length + " упражнений";
+    percent.textContent = pct + "%";
+    try { localStorage.setItem(key, JSON.stringify(checks.map(c => c.checked))); } catch (_) {}
+  }
+  checks.forEach(c => c.addEventListener("change", update));
+  document.getElementById("reset").addEventListener("click", () => {
+    checks.forEach(c => { c.checked = false; });
+    update();
+  });
+  function updateExpandLabel() {
+    expand.textContent = allDetails.every(d => d.open) ? "Свернуть всю технику" : "Раскрыть всю технику";
+  }
+  expand.addEventListener("click", () => {
+    const open = !allDetails.every(d => d.open);
+    allDetails.forEach(d => { d.open = open; });
+    updateExpandLabel();
+  });
+  allDetails.forEach(d => d.addEventListener("toggle", updateExpandLabel));
+  update();
+  updateExpandLabel();
+})();
+</script>
+</body>
+</html>
