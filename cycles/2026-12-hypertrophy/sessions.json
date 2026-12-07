@@ -666,6 +666,230 @@
           "notes": "Стоя на возвышенности на одной ноге; пользователь указал +0 кг внешнего отягощения. Один зарегистрированный односторонний подход; повторы по ногам отдельно не указаны."
         }
       ]
+    },
+    {
+      "id": "s04",
+      "sequence": 4,
+      "date": "2026-12-07",
+      "workout": "A",
+      "stage": 2,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 9,
+      "wellbeing": 8,
+      "energy": 8,
+      "stress": 8,
+      "duration_min": 70,
+      "fatigue": 7,
+      "pain": null,
+      "notes": "План 21 рабочий подход, 20 подтверждены; второй подход сгибаний ног сидя указан как 55 кг, но повторения и RIR пустые, факт выполнения не подтверждён. Не включён в рабочий объём до уточнения. Из 18 подтверждённых подходов с RIR: 13 RIR 2–3, 3 RIR 3–5, 2 RIR 1–2; ещё 2 Dead bug с контролем 10/10. Масса тела, боль/дискомфорт и остальные итоговые поля не заполнены.",
+      "exercises": [
+        {
+          "exercise_id": "incline_db_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ],
+          "notes": "Первый подход 15 кг вместо рекомендованных 12,5 кг: пользователь перепутал вес."
+        },
+        {
+          "exercise_id": "rope_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 11,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "incline_db_press_15",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 40,
+              "reps": 10,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "chest_supported_row",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_press",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 140,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 140,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "В строке второго подхода записан вес 55 кг, повторы и RIR не указаны. Выполнение не подтверждено; второй подход не учтён до уточнения."
+        },
+        {
+          "exercise_id": "reverse_pec_deck",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 20,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 17,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "dead_bug",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            },
+            {
+              "weight_kg": null,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        }
+      ]
     }
   ]
 }
