@@ -264,7 +264,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 6 / сторона · без отягощения"
+              "spec": "2 × 6 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/11-bird-dog-bench.jpg"
             },
             {
               "name": "Bent knee fallout — отведение согнутой ноги лёжа",
@@ -276,7 +277,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 8 / сторона · без отягощения"
+              "spec": "2 × 8 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/12-bent-knee-fallout.jpg"
             },
             {
               "name": "Тяга верхнего блока прямым хватом",
@@ -654,7 +656,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 6 / сторона · без отягощения"
+              "spec": "2 × 6 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/11-bird-dog-bench.jpg"
             },
             {
               "name": "Bent knee fallout — отведение согнутой ноги лёжа",
@@ -666,7 +669,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 8 / сторона · без отягощения"
+              "spec": "2 × 8 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/12-bent-knee-fallout.jpg"
             },
             {
               "name": "Тяга верхнего блока прямым хватом",
@@ -1044,7 +1048,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 6 / сторона · без отягощения"
+              "spec": "2 × 6 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/11-bird-dog-bench.jpg"
             },
             {
               "name": "Bent knee fallout — отведение согнутой ноги лёжа",
@@ -1056,7 +1061,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 8 / сторона · без отягощения"
+              "spec": "2 × 8 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/12-bent-knee-fallout.jpg"
             },
             {
               "name": "Тяга верхнего блока прямым хватом",
@@ -1434,7 +1440,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 6 / сторона · без отягощения"
+              "spec": "2 × 6 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/11-bird-dog-bench.jpg"
             },
             {
               "name": "Bent knee fallout — отведение согнутой ноги лёжа",
@@ -1446,7 +1453,8 @@
               "rest": 90,
               "trackPain": true,
               "trackRir": false,
-              "spec": "2 × 8 / сторона · без отягощения"
+              "spec": "2 × 8 / сторона · без отягощения",
+              "image": "assets/exercises/vladimir/12-bent-knee-fallout.jpg"
             },
             {
               "name": "Тяга верхнего блока прямым хватом",
