@@ -1142,6 +1142,244 @@
           "notes": "Сидя с весом на коленях, та же база веса, что в предыдущей B; общий вес или на каждое колено не уточнено."
         }
       ]
+    },
+    {
+      "id": "s06",
+      "sequence": 6,
+      "date": "2026-12-11",
+      "workout": "C",
+      "stage": 2,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 7.5,
+      "wellbeing": 9,
+      "energy": 9,
+      "stress": 7,
+      "duration_min": 70,
+      "fatigue": 7,
+      "pain": null,
+      "notes": "22 рабочих подхода. Целевой RIR 2–3; фактически 13 подходов RIR 2–3, 7 RIR 3–5, 2 RIR 1–2. Масса тела, боль/дискомфорт и остальные итоговые поля не заполнены.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_barbell_press",
+          "weight_basis": "barbell_total",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 70,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 75,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 75,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Первый рабочий подход 70 кг × 12 выше планового диапазона; второй и третий 75 кг."
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 3,
+              "rir_max": 5,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 55,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "standing_calf_raise",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": null,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "На одной ноге на возвышенности, +0 кг внешнего отягощения."
+        }
+      ]
     }
   ]
 }
