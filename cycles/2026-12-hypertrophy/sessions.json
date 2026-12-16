@@ -1610,6 +1610,252 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s08",
+      "sequence": 8,
+      "date": "2026-12-16",
+      "workout": "B",
+      "stage": 3,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 6.5,
+      "wellbeing": 8,
+      "energy": 7,
+      "stress": 6,
+      "duration_min": 70,
+      "fatigue": 7,
+      "pain": null,
+      "notes": "22 рабочих подхода. Целевой RIR 2–3; фактически 17 подходов RIR 2–3, 2 RIR 1–2, 1 подход без указанного RIR (face pull), 2 Pallof press с контролем 10/10. Комментарий пользователя: «как будто только к концу тренировки разогрелся». Масса тела, боль/дискомфорт и остальные итоговые поля не заполнены.",
+      "exercises": [
+        {
+          "exercise_id": "preacher_curl",
+          "weight_basis": "bar_or_machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "db_french_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "weighted_pullup",
+          "weight_basis": "added",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 12.5,
+              "reps": 9,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 12.5,
+              "reps": 8,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "pallof_press",
+          "weight_basis": "machine_stack",
+          "reps_unit": "per_side",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            },
+            {
+              "weight_kg": 25,
+              "reps": 10,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": 10
+            }
+          ]
+        },
+        {
+          "exercise_id": "bulgarian_split_squat",
+          "weight_basis": "per_hand",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": 17.5,
+              "reps": 10,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": 8,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_shoulder_press",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Первый подход 15 повторений выше планового диапазона; запись RIR 2&3 во втором подходе интерпретирована как 2–3."
+        },
+        {
+          "exercise_id": "cable_fly",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 13,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "cable_lateral_raise",
+          "weight_basis": "per_side_stack",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 19,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "face_pull",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 17,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 20,
+              "rir_min": null,
+              "rir_max": null,
+              "control_score": null
+            }
+          ],
+          "notes": "Пользователь перепутал вес: первый подход 35 кг, второй 30 кг; RIR второго не указан."
+        },
+        {
+          "exercise_id": "seated_calf_raise",
+          "weight_basis": "external_load_unspecified",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 19,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 20,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Сидя с весом на коленях, та же база веса, что в предыдущей B; общий вес или на каждое колено не уточнено."
+        }
+      ]
     }
   ]
 }
