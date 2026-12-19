@@ -1856,6 +1856,247 @@
           "notes": "Сидя с весом на коленях, та же база веса, что в предыдущей B; общий вес или на каждое колено не уточнено."
         }
       ]
+    },
+    {
+      "id": "s09",
+      "sequence": 9,
+      "date": "2026-12-19",
+      "workout": "C",
+      "stage": 3,
+      "source_quality": "user_submitted_log",
+      "bodyweight_kg": null,
+      "sleep_hours": 7,
+      "wellbeing": 7,
+      "energy": 8,
+      "stress": 7,
+      "duration_min": 90,
+      "fatigue": 7,
+      "pain": null,
+      "notes": "22 рабочих подхода. Целевой RIR 2–3; фактически 20 подходов RIR 2–3, 2 RIR 1–2. Гантелей 32,5 кг нет в зале. Масса тела, боль/дискомфорт и остальные итоговые поля не заполнены.",
+      "exercises": [
+        {
+          "exercise_id": "hammer_curl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 15,
+              "reps": 14,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "straight_bar_triceps_pushdown",
+          "weight_basis": "machine_stack",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 15,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "flat_barbell_press",
+          "weight_basis": "barbell_total",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 75,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 80,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 85,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Все три рабочих подхода выполнены по 12 повторений, выше планового диапазона 6–10; вес последовательно 75, 80, 85 кг."
+        },
+        {
+          "exercise_id": "one_arm_chest_supported_row",
+          "weight_basis": "machine_display_total",
+          "reps_unit": "per_arm",
+          "sets": [
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 90,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "seated_db_lateral_raise",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 10,
+              "reps": 20,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            }
+          ]
+        },
+        {
+          "exercise_id": "hack_squat",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Фактически 30 кг вместо рекомендованных 25 кг."
+        },
+        {
+          "exercise_id": "db_rdl",
+          "weight_basis": "per_hand",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Гантелей 32,5 кг нет в зале; пользователь взял 35 кг."
+        },
+        {
+          "exercise_id": "leg_curl",
+          "weight_basis": "machine_display",
+          "reps_unit": "reps",
+          "sets": [
+            {
+              "weight_kg": 60,
+              "reps": 15,
+              "rir_min": 1,
+              "rir_max": 2,
+              "control_score": null
+            },
+            {
+              "weight_kg": 60,
+              "reps": 6,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "Во втором подходе 6 повторений при 60 кг и RIR 2–3, ниже планового диапазона; причина не указана."
+        },
+        {
+          "exercise_id": "standing_calf_raise",
+          "weight_basis": "bodyweight",
+          "reps_unit": "per_leg",
+          "sets": [
+            {
+              "weight_kg": null,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            },
+            {
+              "weight_kg": null,
+              "reps": 12,
+              "rir_min": 2,
+              "rir_max": 3,
+              "control_score": null
+            }
+          ],
+          "notes": "На одной ноге на возвышенности, +0 кг внешнего отягощения."
+        }
+      ]
     }
   ]
 }
